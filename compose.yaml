@@ -1,0 +1,13 @@
+services:
+  edgebook:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      APP_ORIGIN: ${APP_ORIGIN}
+      OWNER_PASSWORD_HASH: ${OWNER_PASSWORD_HASH}
+    volumes:
+      - edgebook-data:/data
+    restart: unless-stopped
+volumes:
+  edgebook-data:

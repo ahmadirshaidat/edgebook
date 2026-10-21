@@ -1,0 +1,2 @@
+# Official MetaQuotes package; install on Windows with 64-bit Python.
+MetaTrader5>=5.0.45,<6

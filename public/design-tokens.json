@@ -1,0 +1,13 @@
+{
+  "name": "EDGEBOOK",
+  "themes": {
+    "dark": {"background":"#1D1E20","card":"#262729","raised":"#303133","border":"#3B3D3D","text":"#DDDAD4","secondary":"#AAA8A3","accent":"#9C535A","loss":"#D99BA0","gain":"#A3B9A2"},
+    "light": {"background":"#F1F0EC","card":"#FAF9F5","raised":"#E9E8E2","border":"#DDDCD5","text":"#343632","secondary":"#696B67","accent":"#9C535A","loss":"#98464F","gain":"#47634C"}
+  },
+  "typography":{"family":"Inter, ui-sans-serif, system-ui, sans-serif","body":16,"lineHeight":1.55,"metadata":[12,13,14],"heading":[28,32],"numberVariant":"tabular-nums"},
+  "spacing":[4,8,12,16,24,32,40],
+  "radii":{"controls":9,"surfaces":14,"dialogs":17},
+  "touchTarget":44,
+  "breakpoints":{"phone":620,"tablet":820,"laptop":1100,"wide":1400},
+  "statusSymbols":{"reviewed":"✓","broken":"✕","missing":"–","pending":"○","bullish":"▲","bearish":"▼","practice":"△"}
+}

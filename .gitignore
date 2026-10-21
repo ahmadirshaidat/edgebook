@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+*.sqlite*
+*.db
+*.log
+*.zip
+__pycache__/
+.venv/
+bridge/device.json
+bridge/*.private.json
+.DS_Store
+.openai/
+coverage/
